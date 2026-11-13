@@ -3,32 +3,12 @@
 	"description": "Greenpeace P4 test-oberon",
 	"license": "MIT",
 	"require": {
-		"greenpeace/planet4-master-theme": "7"
+		"greenpeace/planet4-master-theme": "dev-main"
 	},
 	"scripts": {
 		"install:gravityforms": "wp plugin install --force --activate https://storage.googleapis.com/planet4-3rdparty-plugins/gravityforms_3.1.1.2.zip",
 		"site:custom": [
 			"@install:gravityforms"
 		]
-	},
-	"repositories": [
-		{
-			"type": "package",
-			"package": {
-				"name": "greenpeace/planet4-master-theme",
-				"type": "wordpress-theme",
-				"autoload": {
-					"psr-4": {
-						"P4\\MasterTheme\\": "src/"
-					}
-				},
-				"extra": null,
-				"version": 7,
-				"dist": {
-					"type": "zip",
-					"url": "https://storage.googleapis.com/planet4-packages/planet4-master-theme/16799e0e5fee5f00d9925c1d73ba895a32955225.zip"
-				}
-			}
-		}
-	]
+	}
 }
